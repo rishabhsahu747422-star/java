@@ -4,7 +4,7 @@ public class halfpyramid {
             for (int number = 1; number <= line; number++) {
                 System.out.print(number);
             }
+            System.out.println();
         }
-        System.out.println();
     }
 }
