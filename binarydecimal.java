@@ -1,6 +1,7 @@
 public class binarydecimal {
     public static void main(String[] args) {
         bindec(101);
+        decbin(7);
     }
 
     public static void bindec(int bin) {
@@ -15,5 +16,18 @@ public class binarydecimal {
             bin = bin / 10;
         }
         System.out.println("decimal of " + num + " = " + dec);
+    }
+
+    public static void decbin(int dec) {
+        int pow = 0;
+        int bin = 0;
+        int num = dec;
+        while (dec > 0) {
+            int rem = dec % 2;
+            bin = bin + rem * (int) Math.pow(10, pow);
+            pow++;
+            dec = dec / 2;
+        }
+        System.out.println("binary of " + num + " = " + bin);
     }
 }
