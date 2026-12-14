@@ -2,7 +2,7 @@ public class primeNo {
     public static void main(String[] args) {
         System.out.println(prime(17));
         System.out.println(optprime(17));
-        ;
+        primeinrange(17);
     }
 
     public static boolean prime(int n) {
@@ -21,5 +21,15 @@ public class primeNo {
             }
         }
         return true;
+    }
+
+    static void primeinrange(int n) {
+        for (int i = 2; i <= n; i++) {
+
+            if (optprime(i)) {
+                System.out.print(i + " ");
+            }
+        }
+        System.out.println();
     }
 }
